@@ -27,8 +27,11 @@ In your response, make sure to cover the following details:
 3. Explain why function calls sometimes resolve/evaluate to `undefined`.
 
 ### Response 1
+1. An expression is a piece of code that evaluates to a value. So  `double(5)` is an expression as well as `return num * 2`
 
-Your response...
+2. It is determined what a function call will resolve to by the `return` statement in the function.
+
+3. Function calls sometimes resolve/ evaluate to `undefined` because there is some process in the function that is calling upon something that doesn't exist yet. Or you are trying to `return` something that doesn't exist. 
 
 ---
 
@@ -147,7 +150,7 @@ console.log(count);
 
 ### Response 3
 
-Your response...
+The first one prints out 1 and the second code one prints out 0. This is because the count variable in the first one is located outside of the function and the function refers to that count variable when being called, the `console.log(count)` is also referring to the outside variable `count` because it is in the global scope and is the only variable named count. The second one evaluates to 0, because when the function is called upon the count variable in the function gets reassigned to, and the variable `count` inside of function is now 1, but when you `console.log(count)` then it is going to refer to the count variable in the global scope outside of the function because it can't refer to the `count` variable inside the function since that is scoped to the function. In order to retrieve that variable you would have to `console.log(count)` inside the function. 
 
 ---
 
@@ -173,7 +176,7 @@ Which approach would you choose and why? In your answer, identify at least one p
 
 ### Response 4
 
-Your response...
+I think that approach A would be the one I use because it is the fastest to read and understand, it also uses less code. The issue with approach A is that indexOf`(nameToRemove)` doesn't exist then it will result to -1, and if you input -1 into `splice()` it will remove the last element in the array which is not what we want to do. So in order for it to make sure nothing is changing you have to use a if statement making sure `index` is greater than -1.
 
 ---
 
@@ -183,7 +186,7 @@ Label the basic array methods below with a 1-sentence description of what they d
 
 ### Response 5
 
-- `push(value)` - ???
+- `push(value)` - 
 - `pop()` - ???
 - `shift()` - ???
 - `unshift(value)` - ???
