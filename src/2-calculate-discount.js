@@ -1,14 +1,15 @@
 /* 
 Analyze the following code. Identify the bug and fix it. Then, below, explain what the bug was using scope terminology.
-
+The variable was in the if block scope so the computer couldn't refer to it outside of it.
 <Your analysis goes here>
 
 */
 const calculateDiscount = (price) => {
+  let discountRate = 0;
   if (price > 100) {
-    const discountRate = 0.1;
+    discountRate = 0.1;
   } else {
-    const discountRate = 0.05;
+    discountRate = 0.05;
   }
 
   const discount = price * discountRate;
